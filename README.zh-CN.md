@@ -23,6 +23,8 @@ pip install -e .
 ## 运行
 ```bash
 python mcp_example_coverage_checker.py examples/input.json
+python mcp_example_coverage_checker.py examples/input.json --format markdown
+python mcp_example_coverage_checker.py examples/input.json --min-coverage 0.75
 python -m unittest discover -s tests -v
 ```
 
