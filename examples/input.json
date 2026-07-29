@@ -1,0 +1,15 @@
+{
+  "tools": [
+    {
+      "name": "search",
+      "description": "search repositories",
+      "examples": [
+        "search python"
+      ]
+    },
+    {
+      "name": "review",
+      "description": "review changes"
+    }
+  ]
+}

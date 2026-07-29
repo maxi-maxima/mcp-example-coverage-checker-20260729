@@ -1,0 +1,6 @@
+{
+  "total_tools": 2,
+  "tools_with_examples": 1,
+  "coverage": 0.5,
+  "missing_examples": ["review"]
+}
