@@ -42,10 +42,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Check MCP tool example coverage.")
     parser.add_argument("path", help="manifest json file")
     parser.add_argument("--json", action="store_true", help="emit json")
+    parser.add_argument("--min-coverage", type=float, default=0.0, help="exit 1 when coverage is below this ratio")
     args = parser.parse_args()
     report = check_coverage(load_manifest(Path(args.path).read_text(encoding="utf-8")))
     print(json.dumps(report, ensure_ascii=False, indent=2) if args.json else render_text(report))
-    return 0
+    return 1 if report["coverage"] < args.min_coverage else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
